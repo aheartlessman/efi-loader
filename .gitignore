@@ -1,0 +1,10 @@
+# Build artifacts
+*.efi
+*.obj
+*.pdb
+*.lib
+Build/
+
+# IDE
+.vs/
+*.user
