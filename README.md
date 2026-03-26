@@ -30,9 +30,9 @@ Loader заменяет стандартный Windows Boot Manager (`bootmgfw.e
 
 | Репозиторий | Описание |
 |---|---|
-| **efi-memory-driver** | UEFI драйвер, который загружается Loader-ом |
-| **efi-loader** | UEFI загрузчик (этот репо) |
-| **efi-client** | Windows клиент для взаимодействия с драйвером |
+| [**efi-memory-driver**](https://github.com/aheartlessman/efi-memory-driver) | UEFI драйвер, который загружается Loader-ом |
+| [**efi-loader**](https://github.com/aheartlessman/efi-loader) | UEFI загрузчик (этот репо) |
+| [**efi-client**](https://github.com/aheartlessman/efi-client) | Windows клиент для взаимодействия с драйвером |
 
 ## Структура
 
@@ -48,8 +48,8 @@ Loader собирается вместе с EfiMemoryDriver через общи�
 
 ```bash
 cd edk2
-git clone <efi-memory-driver-url> EfiMemoryDriver
-git clone <efi-loader-url> Loader
+git clone https://github.com/aheartlessman/efi-memory-driver.git EfiMemoryDriver
+git clone https://github.com/aheartlessman/efi-loader.git Loader
 
 edksetup.bat
 cd EfiMemoryDriver
